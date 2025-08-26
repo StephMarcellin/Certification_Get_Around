@@ -1,0 +1,7 @@
+pandas
+plotly.express
+streamlit
+matplotlib
+seaborn
+requests
+pydantic
